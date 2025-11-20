@@ -1,0 +1,3 @@
+bleak~=0.22.3
+aioconsole~=0.8.1
+HueBLE~=1.0.6
